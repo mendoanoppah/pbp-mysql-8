@@ -1,0 +1,19 @@
+{
+  "name": "mysql-campus-s3",
+  "version": "1.0.0",
+  "description": "learn",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx nodemon app.js"
+  },
+  "author": "ioo",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mysql": "^2.18.1",
+    "mysql2": "^3.15.3",
+    "nodemon": "^3.1.11"
+  }
+}
